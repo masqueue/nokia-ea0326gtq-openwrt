@@ -1,0 +1,9 @@
+*.bin
+*.bin.gz
+*.fip
+*.itb
+*.tar.gz
+backups/
+extracted*/
+tftp/
+__pycache__/
